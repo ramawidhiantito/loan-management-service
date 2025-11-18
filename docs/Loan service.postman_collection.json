@@ -14,7 +14,7 @@
 				"header": [],
 				"body": {
 					"mode": "raw",
-					"raw": "{\r\n  \"borrower_id\": 1,\r\n  \"principalAmount\": 5000000,\r\n  \"rate\": 12.5,\r\n  \"roi\": 10.0\r\n}",
+					"raw": "{\r\n  \"borrower_id\": 1,\r\n  \"principal_amount\": 5000000,\r\n  \"rate\": 12.5,\r\n  \"roi\": 10.0\r\n}",
 					"options": {
 						"raw": {
 							"language": "json"
